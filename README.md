@@ -21,6 +21,17 @@
 - **음성은 원작 그대로**(러시아어 224줄 / 영어 224줄)예요. 한국어 음성은 없고 한국어 자막이 나와요. 설정 → 오디오에서 음성 언어를 바꿀 수 있어요.
 - 게임 로직, 3D 모델, 스토리, 음성은 수정하지 않았어요.
 
+## 스크린샷 (한국어판 실행 화면)
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/ko-menu.jpg" alt="한국어 메인 메뉴" width="100%"><br><sub><b>메인 메뉴</b> — 언어 선택 버튼(RU / EN / KO)과 한국어 메뉴</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/ko-prologue.jpg" alt="프롤로그 한국어 자막" width="100%"><br><sub><b>프롤로그</b> — 새 게임 시작 직후 한국어 자막</sub></td>
+  </tr>
+</table>
+
+> 위 화면은 클라우드 브라우저(소프트웨어 렌더링)에서 캡처했어요. 이 환경에서는 프레임이 매우 느려 메뉴와 프롤로그 첫 자막까지만 직접 확인했고, 이후 장면의 번역 표시는 사전 방식 특성상 같은 위치에 적용되지만 실제 플레이로 전부 검증하지는 못했어요. 어색하거나 번역이 빠진 곳은 이슈로 알려 주세요. 원작 장면 스크린샷은 [README.en.md](README.en.md)에 있어요.
+
 ## 플레이 방법
 
 - **온라인**: https://sigco3111.github.io/haruko-waits/ (WebGL 2 지원 브라우저, 데스크톱 권장, 첫 로딩이 조금 길어요)

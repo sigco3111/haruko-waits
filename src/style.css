@@ -7,3 +7,5 @@ html[lang="en"] .loading h2:before{content:"BUILD 53"}html[lang="en"] .brand-sec
 @font-face{font-family:"Press Start 2P";font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/fonts/GowunDodum-ko-subset.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
 @font-face{font-family:"Rubik Glitch";font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/fonts/GowunDodum-ko-subset.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
 @font-face{font-family:"GowunKO";font-display:swap;src:url(../assets/fonts/GowunDodum-ko-subset.woff2) format("woff2")}
+
+html[lang="ko"] .loading h2:before{content:"빌드 53"}

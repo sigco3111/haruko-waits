@@ -1,129 +1,61 @@
 <div align="center">
 
-<p>
-  <a href="README.md"><img src="https://img.shields.io/badge/English-ff8fb3?style=for-the-badge" alt="English"></a>
-  <a href="README.ru.md"><img src="https://img.shields.io/badge/Русский-3b2238?style=for-the-badge" alt="Русский"></a>
-</p>
+# 하루코는 기다려 (Haruko Waits)
 
-# Haruko Waits
+**브라우저에서 바로 즐기는 3D 1인칭 심리 애니메이션 어드벤처 — 비공식 한국어판**
+*Three.js · WebGL 2 · Rapier3D · Web Audio · 한국어 / English / Русский*
 
-**3D first-person psychological anime game running right in the browser**  
-*Three.js · WebGL 2 · Rapier3D · Web Audio · RU & EN (Text + Voice)*
-
-<p>
-  <a href="https://haruko-waits-vercel.vercel.app/">
-    <img src="docs/art/play-banner-en.png" alt="Play Haruko Waits right in your browser at haruko-waits-vercel.vercel.app" width="100%">
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/deqwreew-oss/haruko-waits/releases/latest"><img src="https://img.shields.io/badge/Download_Offline_HTML-v1.0.1_(182_MB)-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Download Offline HTML"></a>
-  <img src="https://img.shields.io/badge/Performance-~120_FPS_Avg-f472b6?style=for-the-badge" alt="120 FPS">
-  <img src="https://img.shields.io/badge/Voices-224_RU_+_224_EN-c084fc?style=for-the-badge" alt="Dual Voices">
-  <a href="https://github.com/deqwreew-oss/haruko-waits/stargazers"><img src="https://img.shields.io/github/stars/deqwreew-oss/haruko-waits?style=for-the-badge&color=ffb3c9&labelColor=3b2238" alt="Stars"></a>
-</p>
-
-<img src="docs/screenshots/hero-menu.jpg" alt="Haruko Waits — Main Menu" width="100%">
+[![플레이](https://img.shields.io/badge/▶_바로_플레이-sigco3111.github.io/haruko--waits-ff8fb3?style=for-the-badge)](https://sigco3111.github.io/haruko-waits/)
 
 </div>
 
-<br>
+> [!IMPORTANT]
+> **비공식 한글화 포크입니다.** 원작은 [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits)이며, 이 저장소는 원작에 한국어 UI·자막·게임 속 글자를 추가한 개인 학습/감상용 번역판입니다.
+> 원작 저장소에는 별도의 LICENSE 파일이 없어 모든 권리는 원작자에게 있다고 보고, 비상업·비영리로만 공개합니다. **원작자나 모델 제작자가 요청하면 즉시 내리겠습니다.**
 
-> [!TIP]
-> **Play right now without downloading anything:** **[https://haruko-waits-vercel.vercel.app/](https://haruko-waits-vercel.vercel.app/)**  
-> Prefer playing completely offline? Grab the single self-contained **`Haruko-Zhdet.html`** (`~182 MB`) from **[Latest Release (v1.0.1)](https://github.com/deqwreew-oss/haruko-waits/releases/latest)** and open it in Chrome, Edge, or Firefox.
+## 한국어판에서 달라진 점
 
-<img src="docs/art/divider.svg" alt="" width="100%">
+- 설정 → 언어에서 **한국어 / English / Русский**를 고를 수 있고, 처음 접속하면 한국어로 시작해요.
+- 메뉴, 설정, 챕터 이름, 아이템 설명, 메모, 선택지, 자막, 3D 방 안의 포스터·메모·화면 글자 등 약 1,100개 문장을 한국어로 번역했어요. (러시아어 원문 기준 사전에 한국어를 추가하는 방식이라 영어판과 같은 위치가 모두 번역돼요.)
+- 한글이 깨지지 않도록 **Gowun Dodum**(SIL OFL 1.1) 한글 부분집합 글꼴을 추가했어요. 기존 글꼴 이름의 한글 영역만 대체해서 영문 글자 모양은 그대로예요.
+- **음성은 원작 그대로**(러시아어 224줄 / 영어 224줄)예요. 한국어 음성은 없고 한국어 자막이 나와요. 설정 → 오디오에서 음성 언어를 바꿀 수 있어요.
+- 게임 로직, 3D 모델, 스토리, 음성은 수정하지 않았어요.
 
-## How it was made
+## 플레이 방법
 
-This game was made in **one shot** plus **one optimization pass**:
-
-1. **One-shot with Sonnet Next:** the entire game (3D rooms, lighting, shaders, story, music, sound effects, UI) was generated from a single prompt ([`prompt/MISIDEen_30k.md`](prompt/MISIDEen_30k.md)) using a few subagents. The only external assets given were the 3D character model and Fish Audio TTS.
-2. **Optimization pass with Gemini 4 Neon:** a follow-up pass was done strictly to optimize performance (~120 FPS average) and polish rough edges (English translation & voiceover, hair/shirt fixes, wall occlusion, 4K WebGL 2 speedups) so players get a smooth experience. **Nothing else was rebuilt** — Neon did not change the character model, story, locations, or core game.
-
-<img src="docs/art/divider.svg" alt="" width="100%">
-
-## Screenshots
-
-*All shots are real-time 1280×720 renders straight from the game on the **Max** graphics preset.*
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/living-day.jpg" alt="Living room (day)" width="100%"><br>
-      <sub><b>Living room (day)</b> — sunlit pastel apartment and Haruko</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/living-horror.jpg" alt="Living room (horror)" width="100%"><br>
-      <sub><b>Living room (horror)</b> — dark shift with glitch city windows</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/bedroom.jpg" alt="Bedroom" width="100%"><br>
-      <sub><b>Bedroom</b> — vanity mirror, notes, and window vista</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/corridor.jpg" alt="Endless corridor" width="100%"><br>
-      <sub><b>Endless corridor</b> — baked global illumination and anomalies</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="docs/screenshots/dreamcore.jpg" alt="Dreamcore" width="100%"><br>
-  <sub><b>Dreamcore</b> — floating apartment fragments, sakura arch, and stopped 17:40 clock</sub>
-</p>
-
-<img src="docs/art/divider.svg" alt="" width="100%">
-
-## What's included
-
-| Feature | Details |
-| :--- | :--- |
-| **Play Online or Offline** | Instant browser launch at **[haruko-waits-vercel.vercel.app](https://haruko-waits-vercel.vercel.app/)** or 100% offline via single-file `Haruko-Zhdet.html`. |
-| **~120 FPS & 4K Presets** | `Max`, `High`, `Medium`, and `Low` presets, render scale slider (`50%–100%`), FPS counter, and `v1.0.1` WebGL 2 fixes (removed MSAA stencil stall, smart shadow updates, closed-door mirror culling). |
-| **Full RU & EN** | Switch **RU \| EN** anytime in the menu or settings. Translates all UI, subtitles, notes, 3D wall posters, and voice lines (224 RU + 224 EN with lip-sync). |
-| **Polish & Bug Fixes** | Fixed white t-shirt fit, smooth framerate-independent hair physics (30–240+ FPS), and proper wall/door occlusion so objects never highlight through walls. |
-
-<img src="docs/art/divider.svg" alt="" width="100%">
-
-## Run locally & about `src/`
-
-Browsers block `fetch()` over `file://`, so run any local HTTP server in the repo root:
+- **온라인**: https://sigco3111.github.io/haruko-waits/ (WebGL 2 지원 브라우저, 데스크톱 권장, 첫 로딩이 조금 길어요)
+- **로컬 실행**: 브라우저가 `file://`에서 fetch를 막으므로 저장소 루트에서 간단한 서버를 켜세요.
 
 ```bash
 python -m http.server 8000
+# http://localhost:8000
 ```
 
-Then open **`http://localhost:8000`**.  
-To repack the repo into a single offline file (`dist/Haruko-Zhdet.html`), run:
+조작: `WASD` 이동 · `Shift` 달리기 · `E`/클릭 상호작용 · `C` 웅크리기 · `Q`/`R` 엿보기 · `Tab` 소지품 · `Esc` 일시정지
 
-```bash
-python tools/pack_singlefile.py
-```
+## 번역 구조 (기술 메모)
 
-> [!NOTE]
-> **Why is `src/main.js` minified?** It is the standard Vite production bundle unpacked from `Haruko-Zhdet.html` so every file stays under GitHub's 100 MB limit (not obfuscation, not malware). The game runs 100% offline with zero external network requests and loads everything from `./assets/`. All readable patch scripts and the packer are in [`tools/`](tools/).
+| 파일 | 내용 |
+| :--- | :--- |
+| `src/bootstrap.js` | 러시아어 원문 → 영어(`EN`) / 한국어(`KO`) 사전과 `__hkTr()` 변환 함수. `ko` 모드에서는 한국어 사전을 먼저 보고, 없으면 영어로 대체해요. 숫자가 들어가는 문장(챕터, 조각, 점수 등)은 정규식 규칙으로 처리해요. |
+| `src/main.js` | Vite 번들. 언어 선택 버튼에 `KO`를 추가하고 기본 언어를 `ko`로 바꾼 것 외에는 원본 그대로예요. |
+| `src/style.css` | 한글 글꼴(`@font-face`, 한글 유니코드 범위 한정) 추가. |
+| `assets/fonts/GowunDodum-ko-subset.woff2` | Gowun Dodum 한글 부분집합(KS X 1001 + 번역에 쓰인 글자). |
+| `README.en.md`, `README.ru.md` | 원작 README (원문 보존). |
 
-<img src="docs/art/divider.svg" alt="" width="100%">
+## 크레딧 (원작 README 기준)
 
-## Credits
-
-- **Idea & prompt:** Just a dragon ([@Waguri_Kaoruko8](https://x.com/Waguri_Kaoruko8))
-- **Generated the game from the prompt:** [@uiduqwer](https://t.me/uiduqwer) (Telegram)
-- **4K WebGL 2 optimization (`v1.0.1`, PR #1):** [@doldol22312](https://github.com/doldol22312) with **Gemini 4 Neon**
-- **FPS optimization, bug fixes, EN localization & README formatting:** **Gemini 4 Neon**
-- **Voice synthesis:** Fish Audio (`s2.1-pro-free`)
-- **Tech:** Three.js, Rapier3D, Web Audio API, SIL OFL fonts
+- **아이디어와 프롬프트**: Just a dragon ([@Waguri_Kaoruko8](https://x.com/Waguri_Kaoruko8))
+- **프롬프트로 게임 생성**: [@uiduqwer](https://t.me/uiduqwer) (Telegram)
+- **4K WebGL 2 최적화 (`v1.0.1`, PR #1)**: [@doldol22312](https://github.com/doldol22312) with Gemini 4 Neon
+- **FPS 최적화, 버그 수정, 영어 현지화**: Gemini 4 Neon
+- **음성 합성**: Fish Audio (`s2.1-pro-free`)
+- **기술**: Three.js, Rapier3D, Web Audio API, SIL OFL 글꼴
+- **한국어 번역·글꼴 추가**: sigco3111 (비공식)
 
 > [!IMPORTANT]
-> **3D character model — Kley ([@Kleymir_Art](https://x.com/Kleymir_Art) / [@Kleymir_](https://x.com/Kleymir_))**  
-> All rights to the 3D character model belong to the original artist. This is a non-commercial project; if the artist asks to remove the model, it will be taken down immediately.
+> **3D 캐릭터 모델 — Kley ([@Kleymir_Art](https://x.com/Kleymir_Art) / [@Kleymir_](https://x.com/Kleymir_))**
+> 3D 캐릭터 모델에 대한 모든 권리는 원 아티스트에게 있습니다. 비상업 프로젝트이며, 아티스트가 모델 삭제를 요청하면 즉시 내립니다.
+> [Patreon](https://patreon.com/kleymirabal) · [Fanbox](https://kleymir.fanbox.cc)
 
-<p>
-  <a href="https://x.com/Kleymir_Art"><img src="https://img.shields.io/badge/Artist_X-@Kleymir__Art-24172b?style=for-the-badge&logo=x&logoColor=white" alt="Kley X"></a>
-  <a href="https://patreon.com/kleymirabal"><img src="https://img.shields.io/badge/Patreon-kleymirabal-ff424d?style=for-the-badge&logo=patreon&logoColor=white" alt="Kley Patreon"></a>
-  <a href="https://kleymir.fanbox.cc"><img src="https://img.shields.io/badge/Fanbox-kleymir.fanbox.cc-f59e0b?style=for-the-badge" alt="Kley Fanbox"></a>
-</p>
+원작 소개와 스크린샷은 [README.en.md](README.en.md) / [README.ru.md](README.ru.md)를 참고하세요.
